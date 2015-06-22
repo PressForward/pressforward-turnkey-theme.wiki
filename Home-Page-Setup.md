@@ -6,6 +6,7 @@ Included in the theme is an optional homepage with a content slider and several 
 
 ## Setting a Static Homepage
 In order to display a static homepage rather than a list of recent posts, wordpress needs to be set and a homepage needs to be created and set to the theme's homepage template.  
+
 1. Create a new page and set the template to "Home Page Template". 
 2. Next, select "Reading" from under "Settings" in the WordPress dashboard.
 3. Set the "Front page displays" option to "A static page" and set the Front page to the page with the homepage template.
