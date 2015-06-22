@@ -1,1 +1,23 @@
-Welcome to the BrewChildTheme wiki!
+#Welcome to the PressForward TurnKey Theme Wiki
+
+## About
+This theme was designed to compliment the [PressForward](http://www.pressforward.org) WordPress plugin. PressForward is a free plugin that provides an editorial workflow for content aggregation and curation within the Wordpress Dashboard. This theme compliments this workflow and allows users to publish aggregated content from a variety of sources on the open web.  The theme's homepage is a one-page template that allows users to display published content from a variety of categories on one page.  Additionally, the theme includes shortcodes that allow users to expose PressForward metadata such as the feeds currently subscribed to and the number of nominations for a selected post. 
+
+## Installation
+1. Download the most recent version of the zip version from the GitHub Repository
+2. In the WordPress directory under 'Themes' select 'Add New' and upload the zip folder.
+3. Activate the theme via the 'Themes' directory in the WordPress dashboard.
+or
+1. Download the most recent version of the zip version from the GitHub Repository
+2. Unzip the directory and place it into your '/wp-content/themes' directory using your FTP client.
+3. Activate the theme via the 'Themes' directory in the WordPress dashboard.
+
+
+## Setup and Theme Options
+* [[Homepage Setup | homepage_setup]]
+* PressForward Shortcodes
+* Theme Templates
+* Content Display Options
+
+## Support
+For more information on the theme contact the PressForward team at info@pressforward.org or submit an issue in the GitHub repository. 
