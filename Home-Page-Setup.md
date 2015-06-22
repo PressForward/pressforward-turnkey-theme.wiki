@@ -1,7 +1,9 @@
 # Homepage Setup
 
 Included in the theme is an optional homepage with a content slider and several "blocks" for recent posts, short excerpts of content, and text.
+
 ![](https://raw.githubusercontent.com/PressForward/images/ThemeImages/Homepage-labels.png)
+
 ## Setting a Static Homepage
 In order to display a static homepage rather than a list of recent posts, wordpress needs to be set and a homepage needs to be created and set to the theme's homepage template.  
 
