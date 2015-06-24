@@ -14,10 +14,9 @@ or
 
 
 ## Setup and Theme Options
-* [[Homepage Setup | homepage_setup]]
-* PressForward Shortcodes
-* Theme Templates
-* Content Display Options
+* [[Home Page Setup | Home-Page-Setup]]
+* [[Theme Options Panel | PressForward-Theme-Options ]]
+* [[Page Templates | Page-Templates]]
 
 ## Support
 For more information on the theme contact the PressForward team at info@pressforward.org or submit an issue in the GitHub repository. 
