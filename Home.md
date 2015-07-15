@@ -9,12 +9,14 @@ _**Please note: There have been reports of a known issue with uploading the them
 1. Download the most recent version of the zip version from the GitHub Repository
 2. In the WordPress directory under 'Themes' select 'Add New' and upload the zip folder.
 3. Activate the theme via the 'Themes' directory in the WordPress dashboard.
+4. The PressForward TurnKey Theme Options panel will appear in the WordPress dashboard at the bottom of the left Wordpress Menu and at the top of the WordPress admin bar. 
 
 or
 
 1. Download the most recent version of the zip version from the GitHub Repository
 2. Unzip the directory and place it into your '/wp-content/themes' directory using your FTP client.
 3. Activate the theme via the 'Themes' directory in the WordPress dashboard.
+4. The PressForward TurnKey Theme Options panel will appear in the WordPress dashboard at the bottom of the left Wordpress Menu and at the top of the WordPress admin bar. 
 
 
 ## Setup and Theme Options
