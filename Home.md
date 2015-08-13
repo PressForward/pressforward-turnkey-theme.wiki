@@ -24,6 +24,7 @@ The PressForward TurnKey Theme Options panel contains all the options for the th
 * [[Home Page Setup | Home-Page-Setup]]
 * [[Theme Options Panel | PressForward-Theme-Options ]]
 * [[Page Templates | Page-Templates]]
+* [[Shortcodes | Shortcodes ]]
 
 ## Support
 For more information on the theme contact the PressForward team at info@pressforward.org or submit an issue in the GitHub repository. 
