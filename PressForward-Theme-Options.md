@@ -1,57 +1,93 @@
-#PressForward Options Panel
+# PressForward Options Panel
 
-##General Settings
-- **Tracking Code**: Including a google analytics tracking code in this option will insert it in the footer template of the theme.
-- **Media w/URL**: This option accepts an image file and inserts it into the header of the site. The most common usage is for uploading a logo. 
-- **Display Comments**: This option provides several options for displaying comments. There are three options: Turn all comments on, turn all comments off, or Turn comments on, but only for specific categories. The categories to display comments on can be set in the next option, **Post Categories with Comments ON**. Multiple categories can be selected in this option.
+## Home Page Panel
+### Slider Options (Block 1)
+_The slider consists of a single block that cycles through the most recent posts from a particular “featured” category or categories. Use this panel to set the number of posts that appear in the slider as well as the category or categories from which the slider pulls from. There is an option to turn the autoplay feature on or off. The entire slider block can also be turned on or off._
+* **Slider (Block 1):** A toggle switch that turns the slider block on or off.
+* **Number of Posts:** This option allows users to control how many featured posts the slider will display. The number of posts the slider will rotate through is indicated by the number of circles at the bottom of the slider.
+* **Number of Words** in the Slider Post Title: This option controls how many words will appear in the title of each post in the slider.
+* **Number of Words in the Slider Excerpt:** This option controls how many words will be pull from the beginning of each post and displayed as the post excerpt in the slider.
+* **Slider Post Category:** This option is used to determine which category (or categories) the slider will pull posts from. If this option is left unset the slider will pull from uncategorized.
+* **Slider Autoplay:** This option determines whether the slider's autoplay function is turned on or off. The option is set to off by default but if turned on the slider will rotate through each post in regular intervals.
 
-##Homepage Settings
-###Slider
-The slider, by default, includes the most recent 4 posts of a featured category, the featured image, and a short snippet (75 words) from the beginning of the post. The **Slider Categories** option defines the categories that the slider should pull from. Multiple categories can be selected. Changes to the number of recent posts or the number of words is not currently supported in the options manual. 
-###Block 2
-_This homepage block includes 4 columns that can contain an icon, a heading that can link to a page, and some html text. The **Block 2** settings in **Homepage Settings** provides settings for each column._
-For each column the following options are available: 
-- **Icon**: This field defines an icon from the FontAwesome library by entering the icon css class. For example, to display the icon for a taxi cab enter 'fa-cab'.
-- **Heading**: This field defines the heading or title of the column. 
-- **Heading Link**: The page that the column heading should link to.
-- **Text**: This field allows for html text that appears under the column's heading. 
+### Block 2
+_The second block of the homepage consists of four “columns”. Each column displays a title which can also link to a page or post within the site. Each column can also include a Font Awesome icon. If you wish include an icon above the title, enter the css class name of the [FontAwesome icon](http://www.fontawesome.io) in the box(s) below._
+* **Block 2:** A toggle switch that turns the block on or off.
+* **Make Column Title a Link:** If this option is checked, the titles for each column will be formatted as a link. Link destinations can be set in the options for each column when this option is turned on.
+For each column the following options are available:
+* **Column Icon:** This field allows users to set a icon to display at the top of the column. Users should enter the css class of the FontAwesome icon they would like to use. (i.e. fa-taxi). See the [FontAwesome Documentation](http://www.fontawesome.io) for more information.
+* **Column Title:** Text for the column heading.
+* **Column Title Link:** This option will only appear if the "Make Column Title a Link" field is checked. This option can be used to select a page within the site to link to.
+* **Column Text:** The text in this column will be displayed in the column below the title. HTML is allowed in this field.
 
-###Block 3
-_The third block on the homepage contains two rows of three columns that can display an icon, a title, and the most recent posts from a particular category._
-The options for each box in this block include: 
-- **Icon**: This field defines an icon from the FontAwesome library by entering the icon css class. For example, to display the icon for a taxi cab enter 'fa-cab'.
-- **Title**: The title that should appear in the box. 
-- **Category to display**: The category should display in the box. The most recent 3 posts will be displayed. 
+### Block 3
+_The third block on the homepage consists of three columns. There is an option to add a second row for each column. Each of these six sections has a title with the option to make it a link. Each section also has an option to select which category will populate the field. Each section can also display an icon. If you wish include an icon above the title, enter the css class name of the FontAwesome icon in the box(s) below. The entire block can be turned on or off._
+* **Block 3:** A toggle switch that turns the block on or off.
+* **Number of Rows in Block 3:** Controls the number of rows that will appear in block 3. Each row in this block is made up of 3 columns.
+* **Make Each Column Title a Link:** If this option is checked, the titles for each column will be formatted as a link. Link destinations can be set in the options for each column when this option is turned on.
+* **Column Icon:** This field allows users to set a icon to display at the top of the column. Users should enter the css class of the FontAwesome icon they would like to use. (i.e. fa-taxi). See the [FontAwesome Documentation](http://www.fontawesome.io) for more information.
+* **Column Title:** Text for the column heading.
+* **Column Title Link:** This option will only appear if the "Make Column Title a Link" field is checked. This option can be used to select a page within the site to link to.
+* **Category:** Each column in Block 3 displays the most recent 3 posts from a selected category or categories.  Use this option to select which category or categories the column should pull from.
 
 ### Block 4
-_The fourth block on the homepage is a full width block that can contain text (including html)._
+_The fourth block of the homepage is a single row designed to feature some text or site information.. The row includes a title (with an option to make it a link) and text. The entire block can be turned on or off._
 
-### Block 5 & 6
-_The last two blocks on the homepage contain widget areas and can be user defined. Set up for these blocks should occur in the widgets section.  Block 5 contains one row of two widgets and Block 6 (the footer) contains 3 widget areas._
+* **Block 4:** A toggle switch that turns the block on or off.
+* **Block Title:** A title to appear at the top of the block.
+* **Title Link:** This option will only appear if the "Make Column Title a Link" field is checked. This option can be used to select a page within the site to link to.
+* **Text:** The text in this column will be displayed in the column below the title. HTML is allowed in this field.
 
-###Homepage Colors
-_This block allows users to change the default colors for the blocks on the homepage._
+### Block 5
+_The fifth block of the homepage is a single row. This row includes a title that can also link to a page or post within the site. The entire block can be turned on or off._
 
-The available options and the default colors are listed below: 
-- **Slider Gradient**: The default is a top to bottom gradient starting at #3887be 0% and ending at #2f719e. 
-- **Block 2 Color**: The default is #f8f8f8.
-- **Block 3 Color**: The default is #142736.
-- **Block 4 Color**: The default is #f8f8f8.
-- **Block 5 Gradient**:T he default is a top to bottom gradient starting at #3887be 0% and ending at #2f719e.
-- **Block 6 color**: The default is #f8f8f8.
-- **Subfloor (Copyright area) Color**: The default is #142736.
+* **Block 5:** A toggle switch that turns the block on or off.
+* **Block Title:** Text for the block heading.
+* **Block Title Link:** This option can be used to select a page within the site that the block title should link to.
+* **Block 5 Category:** Block 5 will display the most recent 5 posts from a selected category or categories. Use this option to select which category or categories the block should pull from.
 
-##Posts Index Page
-_The posts index page template generates a tabbed listing of all posts. The page is broken up into tabs for categories and each tab is seperated out into years. The "Posts Index Page Settings" allow users to define which category is displayed in each tab and provide a title for the tab.  There are seven tabs by default._
-For each tab on the Post Index Page the following options are available: 
-- **Tab Name**: Enter the text that should appear on the tab. 
-- **Category to Display**: Use this dropdown to select the post category that should be displayed in this tab. Currently, only one category per tab can be selected. 
+### Footer
+_Edit the content and appearance of the footer on the homepage._
+* **Footer:** A toggle switch that turns the footer on or off.
+* **Display Copyright and Sitename:** If turned on, the copyright year (current year) and the name of the site will be printed in the footer.
+* **Toggle Footer Text:** if turned on, any additional text or html added in the "Footer Text" option will be output.
 
-##Content Setting 
-- **Breadcrumbs**: This option allows users to turn on or off the breadcrumbs that appear throughout the site. 
-- **Author Profiles**: This option allows users to control whether or not the author profile is displayed after a post.  The author profile appears, when turned on, at the end of a post and includes the author's gravatar and any information includes in the Bio section of their user profile. 
-- **Author Display Options**: The four options in this section control how the author field displays on posts. If the author field is set to on, the theme will display the wordpress author as expected. If turned off, the theme will display the text in the second option and will only display the wordpress author for the categories excluded in option 3. This option was designed to make it possible for PressForward publications to display the author only on certain posts and a generic author on news items or other posts. To see an example of a site that utilizes these options to publish the author's name on featured items and a generic name on news items http://www.digitalhumanitiesnow.com. 
-- **Display Featured Images**: This option allows users to control where featured images are displayed. The available options are: never, always, index only, single post only.
+## Design Elements Panel
+### Colors
+* **Top Bar Background Color**: Allows selection of the background color for the header bar.
+* **Top Bar Text Color**: Allows selection of the font color for the header bar.
+* **Icon Color**: Allow selection of the color of the icons used in blocks 2 and 3.
+* **Slider Gradient (Color #1)**: Allows selection of the color for the top of the slider gradient. This color will display at the top of the slider, and will blend into the user’s selected color for Slider Gradient (Color #2).
+* **Slider Gradient (Color #2)**: Allows selection of the color for the bottom of the slider gradient. This color will display at the bottom of the slider, and will blend into the user’s selected color for Slider Gradient (Color #1).
+* **Slider Bullets**: Allows selection of the color of the bullets at the bottom of the slider used to navigate between pieces.
+* **Block 2 Color**: Allows selection of the background color for block 2.
+* **Block 2 Link Color**: Allows selection of color for Block 2 Title text, as well as the color of the link while it is being clicked (Active) and the color of the link while the mouse is over it (hover).
+* **Block 2 Text Color**: Allows selection of color for Block 2 body text.
+* **Block 3 Background Color** - Allows selection of color for Block 3 background.
+* **Block 3 Link Color** - Allows selection of color for Block 3 Title and body text as well as the color of the link while it is being clicked (Active) and the color of the link while the mouse is over it (hover).
+* **Block 4 Background Color** - Allows selection of color for Block 4 background.
+**Block 4 Text Color**: Allows selection of color for Block 4 body text.
+* **Block 4 Link Color** Allows selection of color for links in the Block 4 body or title text as well as the color of the link while it is being clicked (Active) and the color of the link while the mouse is over it (hover).
+* **Block 5 Text Color**: Allows selection of color for Block 5 body text.
+* **Block 5 Link Color**: - Allows selection of color for links in the Block 5 body or title text as well as the color of the link while it is being clicked (Active) and the color of the link while the mouse is over it (hover).
+* **Block 5 Gradient (Color #1)**: Allows selection of the color for the top of the Block 5 gradient. This color will display at the top of Block 5, and will blend into the user’s selected color for Block 5 Gradient (Color #2).
+* **Block 5 Gradient (Color #2)**: Allows selection of the color for the bottom of the Block 5 gradient. This color will display at the bottom of the Block 5, and will blend into the user’s selected color for Block 5 Gradient (Color #1).
+* **Site Background Color**: Allows selection of the color of the site on all posts.
+* **Post Background Color**: Allows selection of the color of the immediate background on all posts.
+* **Sitewide Link Color**: Allows all links on the site to be given a uniform display color, as well as uniform hover and active colors. Changing link colors in the individual box options will override the sitewide link color for those blocks.
 
-##Import/Export
-_The import and export functions allow users to either import PressForward Turnkey Theme Settings from another install or export them._
+
+### Fonts
+#### Body Fonts
+* **Font Family**: Allows the selection of a uniform font for all body text on the site.
+* **Font Size**: Allows the selection of the size of all body text on the site.
+* **Line Height**: Adjusts the spacing between the lines of all body text on the site.
+* **Letter Spacing**: Adjusts the spacing between the individual letters of body text on the site.
+* **Color**: Changes the color of all body text on the site.
+
+#### Header Fonts
+* **Font Family**: Allows the selection of a uniform font for all header text on the site.
+* **Variant**: Allows users to select how bold the header font will be.
+* **Line Height**: Adjusts the spacing between the lines of all header text on the site.
+* **Letter Spacing**: Adjusts the spacing between the individual letters of header text on the site.
+* **Color**: Changes the color of all header text on the site.
