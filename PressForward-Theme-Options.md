@@ -91,3 +91,28 @@ _Edit the content and appearance of the footer on the homepage._
 * **Line Height**: Adjusts the spacing between the lines of all header text on the site.
 * **Letter Spacing**: Adjusts the spacing between the individual letters of header text on the site.
 * **Color**: Changes the color of all header text on the site.
+
+
+### Content Options
+* **Logo**: Allows the user to select an image to appear in the upper left corner of the top bar.
+* **Logo height**: How many pixels tall the logo will display as.
+* **Logo Width**: How many pixels wide the logo will display as.
+* **Breadcrumbs**: A toggle switch that allows the user to turn Breadcrumbs on or off. Breadcrumbs are a series of links that appear at the top of a post showing the user where they are in the sitemap and providing them links to return to the homepage.
+
+#### Author Display Options
+_The options below control how the author name will display on posts. If "Author Name and Link" is set to on, the theme will display the WordPress author as expected. If turned off, the theme will display the text entered in "Text to Display Rather than Author Name." The categories selected in "Display Author for Categories (Exclude Author Link)" will display the authors name without a link to the author's archive of posts. Turning the author name and link off however can be overridden for select categories using the "Display Author for Categories (Include Author Link)" option. The categories selected in this option will display the author's name and a link to the author's archive of posts as normal._
+* **Display Author Name and Link**: A toggle that selects whether posts will the author’s name, as well as a link to a page displaying all of their work that has appeared on the site.
+* **Text to Display Rather than the Author Name**: If Display Author Name and Link is set to off, this text will appear in place of the author’s name.
+* **Display Author for Categories (Exclude Author Link)**: If Display Author Name and Link is set to off, author names will be displayed in the selected categories without a link to all of their work on the site.
+* **Display Author for Categories (Include Author Link)**: If Display Author Name and Link is set to off, author names will be displayed in the selected categories with a link to all of their work on the site.
+* **Display Nomination Count on Featured Posts**: When set to ‘On’, post pages will display the number of nominations the post received. This option only affects posts in the category used for the slider.
+
+#### PressForward Nomination Count
+_This option displays the nomination count for only the featured items that appear in the slider._
+* Display Nomination Count on Featured Items: If on, this option displays the number of PressForward nominations a post received. It will only display this number if PressForward is installed and active, the post was drafted using PressForward, _and_ the post is in the featured (or the slider) category.
+
+#### Comment Form Display Options
+* **Turn All Comments On**: The comment form will display on all posts.
+* **Turn All Comments Off**: The comment form will not be displayed on any posts.
+* **Turn Comments ON but only for Specific Categories**: Comment forms will be displayed for the selected categories.
+* **Comments on for Specific Categories**: Allows users to select the categories that will have comments if the ‘Turn Comments ON but only for Specific Categories’ option is selected.
